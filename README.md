@@ -1,4 +1,4 @@
-![Alt text](https://raw.githubusercontent.com/mahardisetyoso/mahardisetyoso/refs/heads/main/header.png)
+![Alt text](https://raw.githubusercontent.com/mahardisetyoso/mahardisetyoso/refs/heads/main/header2.jpeg)
 
 
 # Hi, I'm Mahardi 👋
