@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://www.linkedin.com/in/mahardisetyoso/)
 [![GitHub](https://img.shields.io/badge/GitHub-black)](https://github.com/mahardisetyoso)
 
-I'm a **Geospatial / Data Engineering enthusiast** who loves building Pipeline, ETL, dashboards, Streamlit apps, and automations.
+I'm a **Geospatial / Data Engineering and Solution Architect enthusiast** who loves building System Design, Workflow,  Pipeline, ETL, dashboards, Streamlit apps, and automations.
 
 ---
 
